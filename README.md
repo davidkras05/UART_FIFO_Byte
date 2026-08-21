@@ -1,5 +1,5 @@
 # UART_FIFO_Byte
-A simple SystemVerilog implementation of a 1 byte UART FIFO system. Made this just for fun.
+A simple SystemVerilog implementation of a UART Subsystem with 8-byte TX and RX FIFOs. Made this just for fun.
 
 50 MHz clock with a 115,200 baud rate. 434 Cycles per bit transmission.
 
